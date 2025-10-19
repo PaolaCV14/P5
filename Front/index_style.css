@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* ===================== */
+/* NAVBAR CADIDY - DARK ELEGANTE */
+/* ===================== */
+
+.navbar {
+    
+  background-color: #1A1A1A;
+  color: #FFFFFF;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  font-family: 'Poppins', sans-serif;
+}
+
+.logo {
+    margin-left: 40px;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+  filter: brightness(0) invert(1);
+}
+
+.logo h1 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.8rem;
+  margin: 0;
+}
+
+.nav-links li a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.nav-links li a:hover {
+  color: #2F4F4F;
+  transform: scale(1.05);
+}
+
+.btn-login {
+  margin-right: 40px;
+  background-color: #2F4F4F;
+  border: none;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-login:hover {
+  background-color: #8FBC8F;
+  transform: translateY(-2px);
+}
+/* MAIN CONTENT */
+.services {
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.services h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #2F4F4F;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+    justify-content: center;
+}
+
+/* For 4 cards per row on large screens */
+@media (min-width: 1024px) {
+    .card-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    /* 🔹 Alinear contenido al centro */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+
+    /* 🔹 Centrar imagen */
+    display: block;
+    margin: 0 auto 1rem auto;
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+
+.card h3 {
+    margin-bottom: 0.5rem;
+    color: #2F4F4F;
+}
+
+.card p {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+.btn-card {
+    background-color: #2F4F4F;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-card:hover {
+    background-color: #8FBC8F;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background-color: #000000;
+    color: white;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* ===================== */
+/* SEARCH BAR - CADIDY */
+/* ===================== */
+
+.search-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 700px;
+  background-color: #1A1A1A;
+  border-radius: 12px;
+  padding: 0.5rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+  font-size: 1rem;
+  background-color: #2C2C2C;
+  color: #FFFFFF;
+  transition: all 0.3s;
+}
+
+.search-input::placeholder {
+  color: #A0A0A0;
+}
+
+.search-input:focus {
+  background-color: #3A3A3A;
+  box-shadow: 0 0 0 2px #2F4F4F;
+}
+
+.search-btn {
+  background-color: #2F4F4F;
+  border: none;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.search-btn:hover {
+  background-color: #2F4F4F;
+  transform: translateY(-2px);
+}
+
+/* Mobile-friendly */
+@media (max-width: 600px) {
+  .search-container {
+    flex-direction: column;
+    padding: 0.8rem;
+  }
+
+  .search-input {
+    border-radius: 8px;
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .search-btn {
+    width: 100%;
+    border-radius: 8px;
+  }
+}

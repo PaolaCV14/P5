@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle del Servicio</title>
+  <link rel="stylesheet" href="index_style.css">
+</head>
+<body>
+           <nav class="navbar">
+  <div class="logo">
+    <img src="https://cdn-icons-png.flaticon.com/512/826/826070.png" alt="Cadidy Logo">
+    <h1>WORK IT</h1>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="#">Servicios</a></li>
+    <li><a href="#">Agendar</a></li>
+    <li><a href="#">Contacto</a></li>
+  </ul>
+  <button class="btn-login">Iniciar Sesión</button>
+</nav>
+  <main class="container">
+    <div id="detalle-servicio" class="detalle-servicio">
+      <h2 id="titulo-servicio"></h2>
+      <p id="descripcion-servicio"></p>
+    </div>
+  </main>
+
+  <script>
+    // Obtener parámetro de URL
+    const params = new URLSearchParams(window.location.search);
+    const servicio = params.get("name");
+
+    const detalles = {
+      limpieza: {
+        titulo: "Servicio de Limpieza",
+        descripcion: "Personal de limpieza profesional para hogares, oficinas y locales comerciales."
+      },
+      albanileria: {
+        titulo: "Servicio de Albañilería",
+        descripcion: "Expertos en construcción, remodelación y mantenimiento de espacios."
+      },
+      jardineria: {
+        titulo: "Servicio de Jardinería",
+        descripcion: "Cuidamos tus áreas verdes con servicios de poda, diseño y mantenimiento."
+      },
+      plomeria: {
+        titulo: "Servicio de Plomería",
+        descripcion: "Soluciones rápidas para fugas, instalaciones de tuberías y mantenimiento."
+      }
+    };
+
+    const data = detalles[servicio] || { titulo: "Servicio no encontrado", descripcion: "" };
+    document.getElementById("titulo-servicio").textContent = data.titulo;
+    document.getElementById("descripcion-servicio").textContent = data.descripcion;
+  </script>
+</body>
+</html>

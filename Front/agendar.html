@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agendar Servicio - Cadidy</title>
+  <link rel="stylesheet" href="agendar_styles.css" />
+</head>
+<body>
+          <nav class="navbar">
+  <div class="logo">
+    <img src="https://cdn-icons-png.flaticon.com/512/826/826070.png" alt="Cadidy Logo">
+    <h1>WORK IT</h1>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="#">Servicios</a></li>
+    <li><a href="#">Agendar</a></li>
+    <li><a href="#">Contacto</a></li>
+  </ul>
+  <button class="btn-login">Iniciar Sesión</button>
+</nav>
+
+  <main class="container">
+    <h2>Agendar disponibilidad</h2>
+
+    <div class="calendar-container">
+      <div id="calendar"></div>
+      <div class="schedule">
+        <h3>Selecciona hora</h3>
+        <select id="timeSelect">
+          <option value="">Selecciona una hora...</option>
+          <option>09:00 AM</option>
+          <option>10:00 AM</option>
+          <option>11:00 AM</option>
+          <option>12:00 PM</option>
+          <option>01:00 PM</option>
+          <option>03:00 PM</option>
+          <option>04:00 PM</option>
+          <option>05:00 PM</option>
+        </select>
+
+        <button id="confirmBtn">Confirmar cita</button>
+      </div>
+    </div>
+
+    <p id="confirmationMessage" class="confirmation-message"></p>
+  </main>
+
+  <script src="agendar_script.js"></script>
+</body>
+</html>

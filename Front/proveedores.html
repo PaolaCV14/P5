@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work it | Proveedores</title>
+  <link rel="stylesheet" href="proveedores_style.css">
+</head>
+<body>
+          <nav class="navbar">
+  <div class="logo">
+    <img src="https://cdn-icons-png.flaticon.com/512/826/826070.png" alt="Cadidy Logo">
+    <h1>WORK IT</h1>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="#">Servicios</a></li>
+    <li><a href="#">Agendar</a></li>
+    <li><a href="#">Contacto</a></li>
+  </ul>
+  <button class="btn-login">Iniciar Sesión</button>
+</nav>
+
+  
+  <section class="providers">
+    <h2>Proveedores disponibles para <span id="service-name">Limpieza</span></h2>
+
+    <div class="provider-list">
+
+      <!-- CARD 1 -->
+      <div class="provider-card">
+        <div class="provider-header">
+          <img src="https://via.placeholder.com/60" alt="Foto">
+          <div class="provider-info">
+            <h3>María López</h3>
+            <p>⭐ 4.8 / 5</p>
+          </div>
+          <button class="toggle-btn">Ver detalles ▼</button>
+        </div>
+
+        <div class="provider-details">
+          <p><strong>Experiencia:</strong> 3 años en limpieza residencial</p>
+          <p><strong>Disponibilidad:</strong> Lunes a Viernes</p>
+          <p><strong>Zona:</strong> Zapopan</p>
+          <button class="go-btn" onclick="window.location.href='agendar.html'">Ir</button>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="provider-card">
+        <div class="provider-header">
+          <img src="https://via.placeholder.com/60" alt="Foto">
+          <div class="provider-info">
+            <h3>Carlos Martínez</h3>
+            <p>⭐ 4.6 / 5</p>
+          </div>
+          <button class="toggle-btn">Ver detalles ▼</button>
+        </div>
+
+        <div class="provider-details">
+          <p><strong>Experiencia:</strong> 5 años en limpieza de oficinas</p>
+          <p><strong>Disponibilidad:</strong> Fines de semana</p>
+          <p><strong>Zona:</strong> Tlaquepaque</p>
+          <button class="go-btn" onclick="window.location.href='agendar.html'">Ir</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="proveedores_script.js"></script>
+</body>
+</html>
